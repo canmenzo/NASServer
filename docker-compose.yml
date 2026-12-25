@@ -6,7 +6,6 @@
 #   Media/movies     ->  /data/movies      (Radarr root folder)
 #
 # Set PUID/PGID to the owner of Media - `id <user>` gives the numbers.
-# No secrets here: API keys are generated in each app's own UI.
 
 services:
   qbittorrent:
